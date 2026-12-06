@@ -1,0 +1,147 @@
+/* ==========================================================================
+   Desatando Nós — Identidade Visual Artesanal & Editorial (Prévia)
+   Inspirada diretamente na linguagem gráfica do @desatandonos.psi
+   ========================================================================== */
+
+:root {
+    --pergaminho-claro: #F5F4E4;
+    --pergaminho-oliva: #E4E5C1;
+    --pistache: #C9E287;
+    --ambar-sol: #F4C44E;
+    --barro-terracota: #C86D44;
+    --folha-oliva: #44632F;
+    --tinta-carvao: #22211D;
+}
+
+/* Textura sutil de papel artesanal */
+body {
+    background-color: var(--pergaminho-claro);
+    color: var(--tinta-carvao);
+    background-image: radial-gradient(rgba(104, 122, 88, 0.055) 1px, transparent 0);
+    background-size: 24px 24px;
+}
+
+/* Foco visível acessível por teclado */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+    outline: 2px solid var(--barro-terracota);
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
+/* Máscara vertical suave para a foto da UnB no Hero, fundindo com o pergaminho */
+.hero-bg-fade {
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 1) 0%,
+        rgba(0, 0, 0, 0.68) 58%,
+        rgba(0, 0, 0, 0) 100%
+    );
+    mask-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 1) 0%,
+        rgba(0, 0, 0, 0.68) 58%,
+        rgba(0, 0, 0, 0) 100%
+    );
+    transition: opacity 0.2s ease-out, filter 0.2s ease-out;
+}
+
+/* Tarja de título assinatura do coletivo (amarelo-sol + sombra sólida terracota) */
+.tag-desatando {
+    display: inline-block;
+    background-color: var(--ambar-sol);
+    color: var(--tinta-carvao);
+    padding: 0.4rem 1.25rem;
+    box-shadow: 5px 5px 0px var(--barro-terracota);
+    border: 1.5px solid rgba(34, 33, 29, 0.08);
+}
+
+/* Crachá de nome dos profissionais com borda terracota (como nos posts fixados) */
+.badge-terapeuta {
+    display: inline-block;
+    background-color: #FFFFFF;
+    border: 2px solid var(--barro-terracota);
+    border-radius: 0.85rem;
+    padding: 0.45rem 1.25rem;
+    box-shadow: 0 3px 10px rgba(89, 54, 37, 0.06);
+}
+
+/* Papel quadriculado oliva translúcido sobre fotografia da UnB */
+.quadriculado-oliva {
+    background-color: rgba(88, 108, 66, 0.90);
+    background-image:
+        linear-gradient(to right, rgba(245, 244, 228, 0.15) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(245, 244, 228, 0.15) 1px, transparent 1px);
+    background-size: 26px 26px;
+    backdrop-filter: blur(2px);
+}
+
+/* Papel pautado sutil para notas de caderno */
+.caderno-pautado {
+    background-color: #FBF9EE;
+    background-image: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 29px,
+        rgba(200, 109, 68, 0.14) 30px
+    );
+}
+
+/* Sublinhado narrativo intencional */
+.underline-narrativo {
+    text-decoration: underline;
+    text-decoration-color: var(--barro-terracota);
+    text-decoration-thickness: 2.5px;
+    text-underline-offset: 5px;
+}
+
+.underline-creme {
+    text-decoration: underline;
+    text-decoration-color: #F5F4E4;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+
+/* Cartões editoriais com filete superior terracota */
+.card-editorial {
+    background-color: #FBF9EE;
+    border: 1px solid #E2DFC3;
+    border-top: 3px solid var(--barro-terracota);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-editorial:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px -10px rgba(58, 52, 36, 0.12);
+}
+
+/* Acordeão de Dúvidas Frequentes */
+details summary::-webkit-details-marker {
+    display: none;
+}
+
+details[open] .faq-chevron {
+    transform: rotate(180deg);
+}
+
+/* Transições dos modais */
+.modal {
+    transition: opacity 0.25s ease;
+}
+
+.modal-content {
+    transition: transform 0.25s ease;
+}
+
+/* Respeito à preferência de movimento reduzido */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

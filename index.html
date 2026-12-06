@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desatando Nós | Coletivo de Psicologia e Terapia Narrativa</title>
+    <meta name="description" content="Desatando Nós: Coletivo de Psicologia, Terapia Narrativa e Práticas Colaborativas. Atendimentos presenciais em Brasília/DF e online.">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Desatando Nós | Coletivo de Psicologia">
+    <meta property="og:description" content="Quem narra a sua história? Psicologia Clínica, Terapia Narrativa e Práticas Colaborativas em Brasília e online.">
+    <meta property="og:image" content="assets/img/logo.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/img/logo.png">
+
+    <!-- Fontes: Lora (literária), Plus Jakarta Sans (leitura limpa) e Pompiere (caderno autoral do Instagram) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Pompiere&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS & Estilos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="font-sans antialiased selection:bg-pistachio-300 selection:text-ink-900">
+
+    <!-- Fio condutor superior da tríade 🧡💛💚 -->
+    <div class="fixed top-0 inset-x-0 z-50 h-1 flex" aria-hidden="true">
+        <div class="w-1/3 bg-clay-500"></div>
+        <div class="w-1/3 bg-amber-400"></div>
+        <div class="w-1/3 bg-olive-600"></div>
+    </div>
+
+    <!-- Navbar Dinâmica -->
+    <header>
+        <nav id="navbar" class="fixed top-1 w-full z-40 transition-all duration-300 bg-transparent border-b border-transparent">
+            <div class="max-w-6xl mx-auto px-6 py-3.5 flex justify-between items-center">
+                <a href="#" class="flex items-center gap-3 font-serif text-xl sm:text-2xl text-ink-900 font-bold tracking-tight">
+                    <img src="assets/img/logo.png" alt="Logo Desatando Nós" class="h-11 w-auto">
+                    <span>Desatando Nós</span>
+                </a>
+
+                <!-- Links Desktop -->
+                <div class="hidden md:flex items-center space-x-8 text-[0.95rem] font-medium text-ink-900">
+                    <a href="#abordagem" class="hover:text-clay-600 transition">Como trabalhamos</a>
+                    <a href="#coletivo" class="hover:text-clay-600 transition">O coletivo</a>
+                    <a href="#quem-somos" class="hover:text-clay-600 transition">Quem somos</a>
+                    <a href="#faq" class="hover:text-clay-600 transition">Dúvidas</a>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <a href="#contato" class="hidden sm:inline-flex items-center bg-olive-700 hover:bg-olive-800 text-parchment-50 px-5 py-2.5 rounded-full text-sm font-medium transition shadow-sm">
+                        Agendar consulta
+                    </a>
+
+                    <!-- Botão Menu Mobile -->
+                    <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menu de navegação" class="md:hidden p-2 rounded-xl bg-parchment-50/90 border border-clay-500/30 text-ink-900">
+                        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Gaveta Mobile -->
+            <div id="mobile-menu" class="hidden md:hidden bg-parchment-50/98 backdrop-blur-md border-b border-clay-500/25 px-6 pt-3 pb-6 shadow-md">
+                <div class="flex flex-col space-y-3 text-base font-medium text-ink-900">
+                    <a href="#abordagem" class="py-2 border-b border-parchment-200 hover:text-clay-600">Como trabalhamos</a>
+                    <a href="#coletivo" class="py-2 border-b border-parchment-200 hover:text-clay-600">O coletivo</a>
+                    <a href="#quem-somos" class="py-2 border-b border-parchment-200 hover:text-clay-600">Quem somos</a>
+                    <a href="#faq" class="py-2 border-b border-parchment-200 hover:text-clay-600">Dúvidas frequentes</a>
+                    <a href="#contato" class="mt-2 inline-flex items-center justify-center bg-olive-700 hover:bg-olive-800 text-parchment-50 px-5 py-3 rounded-full text-sm font-medium transition">
+                        Agendar consulta
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section: Logo centralizada sobre imagem da UnB fundindo em pergaminho -->
+        <section class="pt-32 pb-20 px-6 min-h-[94vh] flex flex-col justify-center relative overflow-hidden">
+            
+            <!-- Imagem de fundo no topo com degradê orgânico -->
+            <div class="absolute inset-x-0 top-0 h-[80vh] z-0 pointer-events-none overflow-hidden">
+                <img id="hero-bg-img" src="assets/img/hero-unb.jpg" alt="Jardins e arquitetura da Universidade de Brasília ao entardecer" class="w-full h-full object-cover object-top hero-bg-fade">
+                <div class="absolute inset-0 bg-gradient-to-b from-parchment-100/25 via-parchment-100/65 to-parchment-100"></div>
+            </div>
+
+            <div class="max-w-3xl mx-auto text-center relative z-10">
+                <!-- Logo Centralizada em Destaque -->
+                <img src="assets/img/logo.png" alt="Logo Desatando Nós" class="h-[10.4rem] w-auto mx-auto mb-5 drop-shadow-sm">
+
+                <!-- Subtítulo autoral em letra de caderno -->
+                <p class="font-hand text-2xl sm:text-[1.65rem] text-olive-800 tracking-wide mb-3">
+                    Psicologia, Terapia Narrativa e Práticas Colaborativas
+                </p>
+
+                <h1 class="font-serif text-4xl sm:text-5xl md:text-[3.5rem] font-semibold text-ink-900 leading-[1.18] mb-6">
+                    Quem narra a <span class="underline-narrativo">sua história?</span>
+                </h1>
+
+                <p class="text-base sm:text-lg md:text-[1.125rem] text-ink-700 mb-10 max-w-2xl mx-auto leading-[1.75]">
+                    Construímos uma clínica viva, acolhedora e conectada à realidade concreta de cada pessoa. Por meio da Terapia Narrativa e de um diálogo horizontal e sem julgamentos, o cuidado é co-construído no seu tempo, com liberdade para nomear suas próprias experiências e tecer novas possibilidades.
+                </p>
+
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#quem-somos" class="bg-olive-700 hover:bg-olive-800 text-parchment-50 px-8 py-3.5 rounded-full font-medium transition shadow-sm">
+                        Conheça os terapeutas
+                    </a>
+                    <a href="#abordagem" class="bg-parchment-50/95 hover:bg-white text-ink-900 border border-clay-500/45 px-8 py-3.5 rounded-full font-medium transition shadow-sm">
+                        Entenda a abordagem
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Como Trabalhamos: Terapia Narrativa + Quadro Quadriculado Autêntico -->
+        <section id="abordagem" class="py-24 px-6 border-t border-parchment-200/80">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid lg:grid-cols-12 gap-12 lg:gap-14 items-center">
+                    
+                    <!-- Coluna de Texto (7 colunas) -->
+                    <div class="lg:col-span-7">
+                        <div class="mb-7">
+                            <h2 class="tag-desatando font-serif text-2xl sm:text-3xl font-bold">
+                                A Terapia Narrativa
+                            </h2>
+                        </div>
+
+                        <div class="space-y-4 text-ink-700 text-[1.03rem] leading-[1.8] max-w-[65ch]">
+                            <p>
+                                Ao longo da vida, passamos por muitas vivências diferentes. Em alguns momentos, certas experiências de dor ou conflito ganham tanto espaço que começam a nos amarrar a uma única versão sobre quem somos. Para nós, <strong class="text-ink-900 font-semibold">Desatar Nós</strong> é o convite para ressignificar essas amarras, ampliar perspectivas e seguir mais leve por outras direções. É também a celebração da união nas singularidades, formando entrelaços que nos tornam plurais.
+                            </p>
+                            <p>
+                                A Terapia Narrativa é um caminho para nos narrarmos a partir daquilo que tem valor, sentido e importância para nós. Isso não significa invalidar a dor ou o sofrimento, mas compreendê-los dentro da sua história, dos seus vínculos e do seu contexto social, reconhecendo que <strong class="text-ink-900 font-semibold">eles não definem você em sua totalidade</strong>. Onde existe sofrimento, existem também histórias de resistência e potências que já habitam em você.
+                            </p>
+                            <p>
+                                Na prática, nossas sessões formam um espaço reflexivo e horizontal, onde descentralizamos o saber e co-construímos o cuidado com você. Assumimos uma postura de curiosidade autêntica sobre a sua trajetória, o que significa que fazemos muitas perguntas!
+                            </p>
+                        </div>
+
+                        <!-- Dois modos de escuta (Adultos e Crianças) -->
+                        <div class="grid sm:grid-cols-2 gap-4 mt-8">
+                            <div class="bg-parchment-50 border border-parchment-200 border-l-4 border-l-olive-600 rounded-xl p-5">
+                                <h3 class="font-serif font-semibold text-lg text-ink-900 mb-1.5">Jovens, adultos e idosos</h3>
+                                <p class="text-sm text-ink-700 leading-relaxed">
+                                    Conversas abertas, olhar interseccional atento às questões sociais e intervenções sensíveis baseadas em arte e cultura.
+                                </p>
+                            </div>
+                            <div class="bg-parchment-50 border border-parchment-200 border-l-4 border-l-clay-500 rounded-xl p-5">
+                                <h3 class="font-serif font-semibold text-lg text-ink-900 mb-1.5">Crianças</h3>
+                                <p class="text-sm text-ink-700 leading-relaxed">
+                                    O diálogo acontece por meio do lúdico, de dinâmicas e de brincadeiras como linguagem viva, fortalecendo também os vínculos familiares.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Coluna Visual: Composição Jardim UnB + Papel Quadriculado Oliva do Instagram (5 colunas) -->
+                    <div class="lg:col-span-5 relative pb-8">
+                        <div class="relative rounded-2xl overflow-hidden border-2 border-parchment-200 shadow-lg min-h-[470px] flex items-center justify-center p-6 sm:p-8">
+                            <img src="assets/img/hero-unb.jpg" alt="Vegetação e jardins da UnB sob luz solar" loading="lazy" class="absolute inset-0 w-full h-full object-cover object-right-bottom scale-105">
+                            <div class="absolute inset-0 bg-olive-900/20"></div>
+
+                            <!-- Quadro em Papel Quadriculado Oliva (identidade direta do feed @desatandonos.psi) -->
+                            <div class="quadriculado-oliva relative z-10 rounded-lg p-7 sm:p-8 text-center border border-parchment-100/25 shadow-md">
+                                <img src="assets/img/logo.png" alt="" aria-hidden="true" class="h-10 w-auto mx-auto mb-4 brightness-110">
+                                <p class="font-sans text-lg sm:text-[1.2rem] font-medium text-parchment-50 leading-relaxed">
+                                    Que partes da nossa <span class="underline-creme font-semibold">história acabam ficando esquecidas</span> quando olhamos apenas para aquilo que não conseguimos realizar?
+                                </p>
+                                <span class="block font-hand text-xl text-pistachio-200 mt-4">
+                                    Uma história nunca é a história inteira.
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Nota de caderno pautado (Michael White) -->
+                        <div class="caderno-pautado relative z-20 -mt-6 mx-4 sm:ml-6 sm:mr-10 p-5 rounded-xl border border-clay-500/35 border-t-[3px] border-t-clay-500 shadow-md">
+                            <p class="font-serif italic text-ink-900 text-base sm:text-lg leading-snug">
+                                “A pessoa nunca é o problema. O problema é o problema.”
+                            </p>
+                            <p class="text-xs text-ink-500 mt-1.5 font-medium">Princípio da Terapia Narrativa</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- O Coletivo: Fundo Pergaminho-Oliva (#E4E5C1) + Motivos da Tríade 🧡💛💚 -->
+        <section id="coletivo" class="relative py-24 bg-parchment-300 px-6 overflow-hidden border-t-[3px] border-clay-500 border-b border-parchment-200">
+            
+            <!-- Trio de linhas paralelas no canto superior esquerdo (grafismo do post fixado) -->
+            <svg class="hidden md:block absolute top-0 left-6 w-36 h-36 pointer-events-none opacity-80" viewBox="0 0 140 140" fill="none" aria-hidden="true">
+                <line x1="-10" y1="20" x2="75" y2="125" stroke="#79B443" stroke-width="2.5"/>
+                <line x1="-10" y1="42" x2="58" y2="126" stroke="#F4C44E" stroke-width="2.5"/>
+                <line x1="-10" y1="64" x2="41" y2="127" stroke="#C86D44" stroke-width="2.5"/>
+            </svg>
+
+            <!-- Anéis concêntricos orgânicos no canto inferior direito (grafismo do post fixado) -->
+            <svg class="hidden md:block absolute -bottom-10 -right-10 w-56 h-56 pointer-events-none opacity-75" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+                <circle cx="135" cy="135" r="68" stroke="#79B443" stroke-width="2.5"/>
+                <circle cx="128" cy="140" r="62" stroke="#F4C44E" stroke-width="2.5"/>
+                <circle cx="138" cy="129" r="57" stroke="#C86D44" stroke-width="2.5"/>
+            </svg>
+
+            <div class="max-w-4xl mx-auto relative z-10">
+                <div class="text-center mb-10">
+                    <h2 class="tag-desatando font-serif text-2xl sm:text-3xl font-bold">
+                        O Desatando Nós
+                    </h2>
+                    <p class="font-hand text-2xl sm:text-[1.7rem] text-ink-900 mt-5">
+                        Nós desatados e redes tecidas em comunidade
+                    </p>
+                </div>
+
+                <div class="bg-parchment-50/85 backdrop-blur-sm rounded-2xl p-8 sm:p-12 border border-ink-900/10 shadow-sm space-y-5 text-ink-900 text-[1.05rem] leading-[1.82]">
+                    <p>
+                        O <strong>Desatando Nós</strong> nasceu dentro da universidade a partir do encontro de <strong>Pedro, Yasmin, Raíssa e José Ítalo</strong>. Éramos estudantes negros que encontraram uns nos outros uma rede de apoio em um ambiente acadêmico majoritariamente branco e muitas vezes elitista. O acesso e a nossa permanência na universidade devido às políticas afirmativas moldaram profundamente a nossa visão de mundo e a nossa ética na profissão.
+                    </p>
+                    <p>
+                        Nosso grande objetivo é <strong class="underline-narrativo font-semibold">disseminar as práticas narrativas e ir além dos modelos clínicos tradicionais</strong>. Acreditamos em um cuidado que não separa a dor emocional da história, dos vínculos e dos determinantes sociais em que vivemos.
+                    </p>
+                    <p>
+                        Continuamos unidos pela crença de que a psicologia precisa ser democratizada, interseccional e contextualizada. Construímos diariamente um espaço vivo, colaborativo e respeitoso, onde cada pessoa é reconhecida como protagonista da própria história.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quem Somos: Retratos Botânicos em Pistache, Ocre e Âmbar + Crachá Terracota -->
+        <section id="quem-somos" class="py-24 px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-16">
+                    <p class="font-hand text-2xl sm:text-[1.8rem] text-clay-600 mb-2">
+                        Vamos conhecer quem está por trás deste espaço?
+                    </p>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ink-900 mb-3">
+                        Nossos profissionais
+                    </h2>
+                    <p class="text-ink-700 max-w-xl mx-auto">
+                        Clique em cada perfil para ler a trajetória completa e conhecer as frentes de atuação clínica.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    
+                    <!-- Card 1: Pedro Rian (Círculo Ocre) -->
+                    <article class="card-editorial rounded-2xl p-7 flex flex-col justify-between text-center cursor-pointer group" onclick="openModal('modal-pedro')">
+                        <div>
+                            <!-- Moldura Botânica Circular -->
+                            <div class="relative w-44 h-44 mx-auto mb-5 flex items-center justify-center">
+                                <div class="absolute inset-2 rounded-full bg-ochre-300/85"></div>
+                                <!-- Ramos botânicos sutis ao fundo -->
+                                <svg class="absolute inset-0 w-full h-full text-olive-700/45 pointer-events-none" viewBox="0 0 180 180" fill="none" aria-hidden="true">
+                                    <path d="M26 136 C16 105, 24 68, 46 44" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                    <ellipse cx="22" cy="108" rx="9" ry="4.5" transform="rotate(-35 22 108)" stroke="currentColor" stroke-width="1.3"/>
+                                    <ellipse cx="30" cy="80" rx="9" ry="4.5" transform="rotate(-20 30 80)" stroke="currentColor" stroke-width="1.3"/>
+                                    <path d="M154 136 C164 105, 156 68, 134 44" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                    <ellipse cx="158" cy="108" rx="9" ry="4.5" transform="rotate(35 158 108)" stroke="currentColor" stroke-width="1.3"/>
+                                    <ellipse cx="150" cy="80" rx="9" ry="4.5" transform="rotate(20 150 80)" stroke="currentColor" stroke-width="1.3"/>
+                                </svg>
+                                <img src="assets/img/equipe/pedro-rian.jpg" alt="Pedro Rian" loading="lazy" class="relative z-10 w-36 h-36 object-cover rounded-full border-4 border-parchment-50 shadow-sm">
+                            </div>
+
+                            <!-- Crachá com borda terracota -->
+                            <div class="badge-terapeuta mb-3">
+                                <h3 class="font-serif text-xl font-bold text-ink-900 leading-tight">Pedro Rian</h3>
+                            </div>
+
+                            <p class="text-clay-600 text-sm font-semibold">CRP 01/29682 · Cofundador</p>
+                            <p class="text-xs text-olive-700 bg-pistachio-300/45 inline-block px-3 py-1 rounded-full font-medium mt-2 mb-4">
+                                Presencial (Asa Norte) & Online
+                            </p>
+
+                            <p class="text-ink-700 text-sm leading-relaxed mb-6">
+                                Mestrando e pesquisador focado em relações étnico-raciais e interseccionalidade. Atuação clínica com adolescentes, adultos e idosos, com foco majoritário na população LGBTQIAPN+ e masculinidades.
+                            </p>
+                        </div>
+
+                        <button type="button" class="w-full py-2.5 px-4 rounded-xl bg-parchment-200/60 group-hover:bg-amber-300/70 text-ink-900 font-medium text-sm transition inline-flex items-center justify-center gap-1.5">
+                            <span>Ler biografia completa</span>
+                            <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        </button>
+                    </article>
+
+                    <!-- Card 2: Yasmin Nunes (Círculo Pistache) -->
+                    <article class="card-editorial rounded-2xl p-7 flex flex-col justify-between text-center cursor-pointer group" onclick="openModal('modal-yasmin')">
+                        <div>
+                            <div class="relative w-44 h-44 mx-auto mb-5 flex items-center justify-center">
+                                <div class="absolute inset-2 rounded-full bg-pistachio-300/90"></div>
+                                <svg class="absolute inset-0 w-full h-full text-olive-700/45 pointer-events-none" viewBox="0 0 180 180" fill="none" aria-hidden="true">
+                                    <path d="M26 136 C16 105, 24 68, 46 44" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                    <ellipse cx="22" cy="108" rx="9" ry="4.5" transform="rotate(-35 22 108)" stroke="currentColor" stroke-width="1.3"/>
+                                    <ellipse cx="30" cy="80" rx="9" ry="4.5" transform="rotate(-20 30 80)" stroke="currentColor" stroke-width="1.3"/>
+                                    <path d="M154 136 C164 105, 156 68, 134 44" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                    <ellipse cx="158" cy="108" rx="9" ry="4.5" transform="rotate(35 158 108)" stroke="currentColor" stroke-width="1.3"/>
+                                    <ellipse cx="150" cy="80" rx="9" ry="4.5" transform="rotate(20 150 80)" stroke="currentColor" stroke-width="1.3"/>
+                                </svg>
+                                <img src="assets/img/equipe/yasmin-nunes.jpg" alt="Yasmin Nunes" loading="lazy" class="relative z-10 w-36 h-36 object-cover rounded-full border-4 border-parchment-50 shadow-sm">
+                            </div>
+
+                            <div class="badge-terapeuta mb-3">
+                                <h3 class="font-serif text-xl font-bold text-ink-900 leading-tight">Yasmin Nunes</h3>
+                            </div>
+
+                            <p class="text-clay-600 text-sm font-semibold">CRP 01/29702 · Cofundadora</p>
+                            <p class="text-xs text-olive-700 bg-pistachio-300/45 inline-block px-3 py-1 rounded-full font-medium mt-2 mb-4">
+                                Presencial (Brasília) & Online
+                            </p>
+
+                            <p class="text-ink-700 text-sm leading-relaxed mb-6">
+                                Mestranda em Educação, dedica seu trabalho clínico ao atendimento de crianças, adolescentes e adultos, utilizando o lúdico e o brincar como via potente de diálogo e fortalecimento familiar.
+                            </p>
+                        </div>
+
+                        <button type="button" class="w-full py-2.5 px-4 rounded-xl bg-parchment-200/60 group-hover:bg-amber-300/70 text-ink-900 font-medium text-sm transition inline-flex items-center justify-center gap-1.5">
+                            <span>Ler biografia completa</span>
+                            <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        </button>
+                    </article>
+
+                    <!-- Card 3: Raíssa Almeida (Círculo Âmbar-Sol) -->
+                    <article class="card-editorial rounded-2xl p-7 flex flex-col justify-between text-center cursor-pointer group" onclick="openModal('modal-raissa')">
+                        <div>
+                            <div class="relative w-44 h-44 mx-auto mb-5 flex items-center justify-center">
+                                <div class="absolute inset-2 rounded-full bg-amber-200/95"></div>
+                                <svg class="absolute inset-0 w-full h-full text-clay-600/40 pointer-events-none" viewBox="0 0 180 180" fill="none" aria-hidden="true">
+                                    <path d="M26 136 C16 105, 24 68, 46 44" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                    <ellipse cx="22" cy="108" rx="9" ry="4.5" transform="rotate(-35 22 108)" stroke="currentColor" stroke-width="1.3"/>
+                                    <ellipse cx="30" cy="80" rx="9" ry="4.5" transform="rotate(-20 30 80)" stroke="currentColor" stroke-width="1.3"/>
+                                    <path d="M154 136 C164 105, 156 68, 134 44" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                                    <ellipse cx="158" cy="108" rx="9" ry="4.5" transform="rotate(35 158 108)" stroke="currentColor" stroke-width="1.3"/>
+                                    <ellipse cx="150" cy="80" rx="9" ry="4.5" transform="rotate(20 150 80)" stroke="currentColor" stroke-width="1.3"/>
+                                </svg>
+                                <img src="assets/img/equipe/raissa.jpg" alt="Raíssa Almeida" loading="lazy" class="relative z-10 w-36 h-36 object-cover rounded-full border-4 border-parchment-50 shadow-sm">
+                            </div>
+
+                            <div class="badge-terapeuta mb-3">
+                                <h3 class="font-serif text-xl font-bold text-ink-900 leading-tight">Raíssa Almeida</h3>
+                            </div>
+
+                            <p class="text-clay-600 text-sm font-semibold">CRP 01/29228 · Cofundadora</p>
+                            <p class="text-xs text-olive-700 bg-pistachio-300/45 inline-block px-3 py-1 rounded-full font-medium mt-2 mb-4">
+                                Atendimento Online
+                            </p>
+
+                            <p class="text-ink-700 text-sm leading-relaxed mb-6">
+                                Psicóloga graduada pela UnB e especialista em Atenção Básica (Fiocruz Brasília / SES-DF), com prática articulada à arteterapia, educação em saúde e questões psicossociais.
+                            </p>
+                        </div>
+
+                        <button type="button" class="w-full py-2.5 px-4 rounded-xl bg-parchment-200/60 group-hover:bg-amber-300/70 text-ink-900 font-medium text-sm transition inline-flex items-center justify-center gap-1.5">
+                            <span>Ler biografia completa</span>
+                            <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        </button>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Dúvidas Frequentes: Acordeão Editorial Acessível -->
+        <section id="faq" class="py-24 px-6 bg-parchment-50 border-t border-parchment-200">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center mb-14">
+                    <h2 class="tag-desatando font-serif text-2xl sm:text-3xl font-bold">
+                        Dúvidas frequentes
+                    </h2>
+                </div>
+
+                <div class="space-y-4">
+                    <details open class="group bg-parchment-100/80 border border-parchment-200 open:border-clay-500/60 rounded-2xl p-6 transition">
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-serif text-xl font-semibold text-ink-900">
+                            <span>Qual é o público atendido por vocês?</span>
+                            <span class="faq-chevron shrink-0 w-8 h-8 rounded-full bg-parchment-200 flex items-center justify-center text-clay-600 transition-transform duration-200">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </span>
+                        </summary>
+                        <p class="text-ink-700 leading-[1.75] mt-4 pt-4 border-t border-parchment-200">
+                            Atendemos crianças, adolescentes, adultos e idosos, de acordo com a atuação de cada profissional: Yasmin atende crianças, adolescentes e adultos; Pedro atende adolescentes, adultos e idosos, com atuação voltada majoritariamente à população LGBTQIAPN+; e Raíssa Almeida realiza escuta clínica articulada às questões psicossociais e à arteterapia. Como coletivo, temos compromisso ético e compreendemos profundamente as especificidades da atuação clínica com a <strong>população LGBTQIAPN+</strong> e com diferentes contextos socioculturais.
+                        </p>
+                    </details>
+
+                    <details class="group bg-parchment-100/80 border border-parchment-200 open:border-clay-500/60 rounded-2xl p-6 transition">
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-serif text-xl font-semibold text-ink-900">
+                            <span>Como funciona a primeira consulta?</span>
+                            <span class="faq-chevron shrink-0 w-8 h-8 rounded-full bg-parchment-200 flex items-center justify-center text-clay-600 transition-transform duration-200">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </span>
+                        </summary>
+                        <p class="text-ink-700 leading-[1.75] mt-4 pt-4 border-t border-parchment-200">
+                            A primeira sessão é, antes de tudo, uma conversa franca e acolhedora. Buscamos entender o que motivou você a procurar a psicoterapia, como gostaria que caminhássemos juntos e explorar de que maneiras aquilo que hoje aparece como “problema” tem afetado a sua história e o seu cotidiano.
+                        </p>
+                    </details>
+
+                    <details class="group bg-parchment-100/80 border border-parchment-200 open:border-clay-500/60 rounded-2xl p-6 transition">
+                        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-serif text-xl font-semibold text-ink-900">
+                            <span>Quais são os valores das sessões? Aceitam plano de saúde?</span>
+                            <span class="faq-chevron shrink-0 w-8 h-8 rounded-full bg-parchment-200 flex items-center justify-center text-clay-600 transition-transform duration-200">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                            </span>
+                        </summary>
+                        <p class="text-ink-700 leading-[1.75] mt-4 pt-4 border-t border-parchment-200">
+                            Atendemos na modalidade particular (com emissão de recibo para solicitação de reembolso junto ao seu convênio, caso aplicável). Pelas normas éticas do Conselho Federal de Psicologia (CFP), não divulgamos valores publicamente, mas há sempre abertura para diálogo sobre honorários em nosso contato direto, além de vagas reservadas para atendimento social.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Localização & Contato -->
+        <section id="contato" class="py-24 bg-parchment-200/75 px-6 border-t border-parchment-300">
+            <div class="max-w-6xl mx-auto space-y-10">
+                
+                <div class="text-center max-w-2xl mx-auto">
+                    <h2 class="tag-desatando font-serif text-2xl sm:text-3xl font-bold mb-5">
+                        Vamos conversar?
+                    </h2>
+                    <p class="text-ink-700 text-lg leading-relaxed">
+                        Realizamos atendimentos na modalidade <strong>Online</strong> (para todo o Brasil e exterior) e <strong>Presencial</strong> em Brasília/DF nos espaços abaixo.
+                    </p>
+                </div>
+
+                <!-- Bloco 1: Pedro Rian -->
+                <div class="grid md:grid-cols-2 bg-parchment-50 rounded-2xl overflow-hidden shadow-sm border border-parchment-300 border-t-[3px] border-t-clay-500">
+                    <div class="p-8 sm:p-10 lg:p-12 flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block bg-ochre-300/40 text-ink-900 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+                                Atendimento Presencial & Online
+                            </span>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink-900 mb-1">Pedro Rian</h3>
+                            <p class="text-clay-600 text-sm font-medium mb-6">CRP 01/29682</p>
+
+                            <div class="flex items-start mb-8">
+                                <svg class="w-5 h-5 text-clay-500 mt-1 mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                                <div>
+                                    <h4 class="font-semibold text-ink-900">Protagonize Espaço Terapêutico</h4>
+                                    <p class="text-ink-700 text-sm mt-1 leading-relaxed">
+                                        Edifício Bittar I, SEP/N 513, Bloco A, Lote 01<br>
+                                        Asa Norte, Brasília/DF · CEP 70768-900<br>
+                                        <a href="https://www.google.com/maps/place/Protagonize+Espa%C3%A7o+Terap%C3%AAutico/data=!4m2!3m1!1s0x0:0x7d3f8d6c002a29e4?sa=X&ved=1t:2428&ictx=111" target="_blank" rel="noopener noreferrer" class="text-clay-600 font-medium hover:underline inline-block mt-1.5">
+                                            Abrir localização no Google Maps
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="https://wa.me/5561992766576?text=Olá%20Pedro!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20sessões." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2.5 w-full bg-olive-700 hover:bg-olive-800 text-parchment-50 px-6 py-3.5 rounded-xl font-medium transition shadow-sm">
+                            <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 001.333 4.993L2 22l5.233-1.237a9.994 9.994 0 004.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0012.031 2zm5.822 14.127c-.245.691-1.425 1.318-1.976 1.404-.507.079-1.148.112-1.855-.113-.428-.136-.979-.317-1.682-.621-2.961-1.278-4.896-4.262-5.044-4.46-.147-.197-1.205-1.603-1.205-3.058 0-1.455.763-2.171 1.034-2.467.271-.296.591-.37.788-.37.197 0 .394.002.566.01.182.009.426-.069.666.508.246.592.837 2.047.911 2.195.074.148.123.321.025.518-.099.198-.148.321-.296.494-.148.173-.311.386-.444.518-.148.148-.302.309-.13.605.172.296.766 1.263 1.644 2.046 1.13 1.008 2.083 1.32 2.379 1.468.296.148.468.123.641-.074.172-.197.739-.863.936-1.159.197-.296.394-.247.665-.148.271.099 1.725.814 2.02.962.296.148.493.222.567.345.074.123.074.715-.171 1.406z"/></svg>
+                            <span>Agendar com Pedro Rian</span>
+                        </a>
+                    </div>
+
+                    <div class="h-80 md:h-auto min-h-[340px] border-t md:border-t-0 md:border-l border-parchment-200">
+                        <iframe 
+                            src="https://maps.google.com/maps?q=Protagonize%20Espa%C3%A7o%20Terap%C3%AAutico%20SEPN%20513%20Bras%C3%ADlia&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                            title="Localização Protagonize Espaço Terapêutico"
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Bloco 2: Yasmin Nunes -->
+                <div class="grid md:grid-cols-2 bg-parchment-50 rounded-2xl overflow-hidden shadow-sm border border-parchment-300 border-t-[3px] border-t-clay-500">
+                    <div class="p-8 sm:p-10 lg:p-12 flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block bg-pistachio-300/60 text-ink-900 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+                                Atendimento Presencial & Online
+                            </span>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink-900 mb-1">Yasmin Nunes</h3>
+                            <p class="text-clay-600 text-sm font-medium mb-6">CRP 01/29702</p>
+
+                            <div class="flex items-start mb-8">
+                                <svg class="w-5 h-5 text-clay-500 mt-1 mr-3 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                                <div>
+                                    <h4 class="font-semibold text-ink-900">Psicóloga Yasmin Nunes Melo</h4>
+                                    <p class="text-ink-700 text-sm mt-1 leading-relaxed">
+                                        Atendimento presencial em Brasília/DF<br>
+                                        <a href="https://www.google.com/maps/place/Psic%C3%B3loga+Yasmin+Nunes+Melo/data=!4m2!3m1!1s0x0:0xfdb9796a86d84df?sa=X&ved=1t:2428&ictx=111" target="_blank" rel="noopener noreferrer" class="text-clay-600 font-medium hover:underline inline-block mt-1.5">
+                                            Abrir localização no Google Maps
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="https://wa.me/5561996994094?text=Olá%20Yasmin!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20sessões." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2.5 w-full bg-olive-700 hover:bg-olive-800 text-parchment-50 px-6 py-3.5 rounded-xl font-medium transition shadow-sm">
+                            <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 001.333 4.993L2 22l5.233-1.237a9.994 9.994 0 004.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0012.031 2zm5.822 14.127c-.245.691-1.425 1.318-1.976 1.404-.507.079-1.148.112-1.855-.113-.428-.136-.979-.317-1.682-.621-2.961-1.278-4.896-4.262-5.044-4.46-.147-.197-1.205-1.603-1.205-3.058 0-1.455.763-2.171 1.034-2.467.271-.296.591-.37.788-.37.197 0 .394.002.566.01.182.009.426-.069.666.508.246.592.837 2.047.911 2.195.074.148.123.321.025.518-.099.198-.148.321-.296.494-.148.173-.311.386-.444.518-.148.148-.302.309-.13.605.172.296.766 1.263 1.644 2.046 1.13 1.008 2.083 1.32 2.379 1.468.296.148.468.123.641-.074.172-.197.739-.863.936-1.159.197-.296.394-.247.665-.148.271.099 1.725.814 2.02.962.296.148.493.222.567.345.074.123.074.715-.171 1.406z"/></svg>
+                            <span>Agendar com Yasmin Nunes</span>
+                        </a>
+                    </div>
+
+                    <div class="h-80 md:h-auto min-h-[340px] border-t md:border-t-0 md:border-l border-parchment-200">
+                        <iframe 
+                            src="https://maps.google.com/maps?q=Psic%C3%B3loga%20Yasmin%20Nunes%20Melo%20Bras%C3%ADlia&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                            title="Localização Psicóloga Yasmin Nunes Melo"
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Bloco 3: Raíssa Almeida -->
+                <div class="bg-parchment-50 rounded-2xl p-8 sm:p-10 lg:p-12 shadow-sm border border-parchment-300 border-t-[3px] border-t-clay-500 flex flex-col md:flex-row items-center justify-between gap-8">
+                    <div class="max-w-xl text-center md:text-left">
+                        <span class="inline-block bg-amber-200/80 text-ink-900 text-xs font-semibold px-3 py-1 rounded-full mb-3">
+                            Atendimento Online
+                        </span>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink-900 mb-1">Raíssa Almeida</h3>
+                        <p class="text-clay-600 text-sm font-medium mb-3">CRP 01/29228</p>
+                        <p class="text-ink-700 text-sm sm:text-base leading-relaxed">
+                            Atendimentos na modalidade online para todo o Brasil e exterior, com escuta clínica acolhedora, recursos de arteterapia e olhar atento às questões psicossociais e aos determinantes sociais.
+                        </p>
+                    </div>
+                    <div class="w-full md:w-auto shrink-0">
+                        <a href="https://wa.me/5561995587439?text=Olá%20Raíssa!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20sessões." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2.5 w-full md:w-auto whitespace-nowrap bg-olive-700 hover:bg-olive-800 text-parchment-50 px-8 py-3.5 rounded-xl font-medium transition shadow-sm">
+                            <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 001.333 4.993L2 22l5.233-1.237a9.994 9.994 0 004.779 1.217h.004c5.505 0 9.988-4.478 9.989-9.984 0-2.669-1.037-5.176-2.922-7.062A9.935 9.935 0 0012.031 2zm5.822 14.127c-.245.691-1.425 1.318-1.976 1.404-.507.079-1.148.112-1.855-.113-.428-.136-.979-.317-1.682-.621-2.961-1.278-4.896-4.262-5.044-4.46-.147-.197-1.205-1.603-1.205-3.058 0-1.455.763-2.171 1.034-2.467.271-.296.591-.37.788-.37.197 0 .394.002.566.01.182.009.426-.069.666.508.246.592.837 2.047.911 2.195.074.148.123.321.025.518-.099.198-.148.321-.296.494-.148.173-.311.386-.444.518-.148.148-.302.309-.13.605.172.296.766 1.263 1.644 2.046 1.13 1.008 2.083 1.32 2.379 1.468.296.148.468.123.641-.074.172-.197.739-.863.936-1.159.197-.296.394-.247.665-.148.271.099 1.725.814 2.02.962.296.148.493.222.567.345.074.123.074.715-.171 1.406z"/></svg>
+                            <span>Agendar com Raíssa Almeida</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-olive-900 text-parchment-100 border-t-[3px] border-clay-500">
+        <div class="max-w-6xl mx-auto px-6 py-12 flex flex-col md:flex-row justify-between items-center gap-6 text-sm">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-parchment-50 flex items-center justify-center p-1.5">
+                    <img src="assets/img/logo.png" alt="Logo Desatando Nós" class="w-full h-full object-contain">
+                </div>
+                <div>
+                    <p class="font-serif font-semibold text-base text-parchment-50">Desatando Nós</p>
+                    <p class="text-xs text-parchment-200/80">Psicologia, Terapia Narrativa e Práticas Colaborativas · Brasília/DF e Online</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center gap-5">
+                <a href="https://instagram.com/desatandonos.psi" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-olive-800 hover:bg-olive-700 text-parchment-50 px-4 py-2 rounded-full transition">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    <span>@desatandonos.psi</span>
+                </a>
+                <p class="text-parchment-200/75 text-xs">&copy; 2026 Desatando Nós. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modais de Biografia -->
+
+    <!-- Modal Pedro Rian -->
+    <div id="modal-pedro" role="dialog" aria-modal="true" aria-labelledby="modal-pedro-title" class="modal fixed inset-0 z-50 hidden bg-olive-900/65 backdrop-blur-sm flex items-center justify-center p-4 opacity-0">
+        <div class="modal-content bg-parchment-50 border-t-4 border-t-clay-500 rounded-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto p-8 md:p-11 relative scale-95 shadow-2xl">
+            <button type="button" aria-label="Fechar" onclick="closeModal('modal-pedro')" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-parchment-200/80 hover:bg-parchment-300 text-ink-900 flex items-center justify-center transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+
+            <div class="text-center mb-7">
+                <div class="w-32 h-32 rounded-full bg-ochre-300 p-1.5 mx-auto mb-4">
+                    <img src="assets/img/equipe/pedro-rian.jpg" alt="Pedro Rian" class="w-full h-full object-cover rounded-full border-2 border-parchment-50">
+                </div>
+                <p class="font-hand text-2xl text-clay-600 mb-1">Olá! Me chamo Pedro Rian</p>
+                <h3 id="modal-pedro-title" class="font-serif text-2xl sm:text-3xl font-bold text-ink-900">Pedro Rian</h3>
+                <p class="text-clay-600 text-sm font-semibold mt-1">CRP 01/29682 · Cofundador</p>
+            </div>
+
+            <div class="space-y-4 text-ink-700 leading-[1.8]">
+                <p>Mestrando e pesquisador focado em relações étnico-raciais e interseccionalidade, com atuação que perpassa a psicologia psicossocial junto a populações em situação de vulnerabilidade. Fiz parte do PET Psicologia e atuo como membro pesquisador do Núcleo de Estudos e Pesquisa em Saúde Mental e Interseccionalidade (NEPRINS).</p>
+                <p>Na clínica, meu público abrange adolescentes, adultos e idosos, com atendimento voltado majoritariamente à população LGBTQIAPN+ (comunidade da qual também faço parte). Tenho acompanhado pessoas em transição de gênero, questões de orientação sexual, depressão, ansiedade, relacionamentos amorosos, tensões raciais e questões de gênero, como o desdobramento do machismo sobre o esgotamento de mulheres no cuidado (mulheres cansadas de cuidar de tudo sozinhas) ou a desconstrução das masculinidades.</p>
+                <p><strong class="text-ink-900">O que me move na psicologia?</strong> A possibilidade de mudança. Eu acredito em fazer uma psicologia diferente, não hegemônica, situada e contextualizada. Acredito em uma clínica onde as questões socioculturais do paciente não fiquem de fora do meu olhar.</p>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-parchment-200 flex justify-center">
+                <a href="https://wa.me/5561992766576?text=Olá%20Pedro!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20sessões." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-olive-700 hover:bg-olive-800 text-parchment-50 px-7 py-3 rounded-xl font-medium transition">
+                    <span>Conversar com Pedro no WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Yasmin Nunes -->
+    <div id="modal-yasmin" role="dialog" aria-modal="true" aria-labelledby="modal-yasmin-title" class="modal fixed inset-0 z-50 hidden bg-olive-900/65 backdrop-blur-sm flex items-center justify-center p-4 opacity-0">
+        <div class="modal-content bg-parchment-50 border-t-4 border-t-clay-500 rounded-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto p-8 md:p-11 relative scale-95 shadow-2xl">
+            <button type="button" aria-label="Fechar" onclick="closeModal('modal-yasmin')" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-parchment-200/80 hover:bg-parchment-300 text-ink-900 flex items-center justify-center transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+
+            <div class="text-center mb-7">
+                <div class="w-32 h-32 rounded-full bg-pistachio-300 p-1.5 mx-auto mb-4">
+                    <img src="assets/img/equipe/yasmin-nunes.jpg" alt="Yasmin Nunes" class="w-full h-full object-cover rounded-full border-2 border-parchment-50">
+                </div>
+                <p class="font-hand text-2xl text-clay-600 mb-1">Olá! Me chamo Yasmin Nunes</p>
+                <h3 id="modal-yasmin-title" class="font-serif text-2xl sm:text-3xl font-bold text-ink-900">Yasmin Nunes</h3>
+                <p class="text-clay-600 text-sm font-semibold mt-1">CRP 01/29702 · Cofundadora</p>
+            </div>
+
+            <div class="space-y-4 text-ink-700 leading-[1.8]">
+                <p>Mestranda em Educação, trago para a clínica um olhar cuidadoso sobre o desenvolvimento e a aprendizagem humana. Meu trabalho abrange crianças, adolescentes e adultos, sempre com foco em construir um espaço seguro para a expressão das emoções.</p>
+                <p>Com o público infantojuvenil, utilizo fortemente os recursos lúdicos e as brincadeiras como via de acesso à narrativa de vida da criança, entendendo que o brincar é uma linguagem poderosa. Também valorizo o fortalecimento do vínculo familiar como parte essencial da terapia.</p>
+                <p>Assim como o propósito fundador do coletivo, busco uma atuação pautada pela ética, democratização do acesso à saúde mental e uma escuta que acolhe o contexto social de cada pessoa que chega ao consultório.</p>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-parchment-200 flex justify-center">
+                <a href="https://wa.me/5561996994094?text=Olá%20Yasmin!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20sessões." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-olive-700 hover:bg-olive-800 text-parchment-50 px-7 py-3 rounded-xl font-medium transition">
+                    <span>Conversar com Yasmin no WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Raíssa Almeida -->
+    <div id="modal-raissa" role="dialog" aria-modal="true" aria-labelledby="modal-raissa-title" class="modal fixed inset-0 z-50 hidden bg-olive-900/65 backdrop-blur-sm flex items-center justify-center p-4 opacity-0">
+        <div class="modal-content bg-parchment-50 border-t-4 border-t-clay-500 rounded-2xl w-full max-w-2xl max-h-[90vh] overflow-y-auto p-8 md:p-11 relative scale-95 shadow-2xl">
+            <button type="button" aria-label="Fechar" onclick="closeModal('modal-raissa')" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-parchment-200/80 hover:bg-parchment-300 text-ink-900 flex items-center justify-center transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+
+            <div class="text-center mb-7">
+                <div class="w-32 h-32 rounded-full bg-amber-200 p-1.5 mx-auto mb-4">
+                    <img src="assets/img/equipe/raissa.jpg" alt="Raíssa Almeida" class="w-full h-full object-cover rounded-full border-2 border-parchment-50">
+                </div>
+                <p class="font-hand text-2xl text-clay-600 mb-1">Olá! Me chamo Raíssa Almeida</p>
+                <h3 id="modal-raissa-title" class="font-serif text-2xl sm:text-3xl font-bold text-ink-900">Raíssa Almeida</h3>
+                <p class="text-clay-600 text-sm font-semibold mt-1">CRP 01/29228 · Cofundadora</p>
+            </div>
+
+            <div class="space-y-4 text-ink-700 leading-[1.8]">
+                <p>Psicóloga graduada pela Universidade de Brasília (UnB), com registro no CRP 01/29228. Atua como psicóloga clínica e especialista pelo Programa de Residência Multiprofissional em Atenção Básica (Fiocruz Brasília / SES-DF).</p>
+                <p>Sua prática é articulada à escuta clínica, saúde mental, determinantes sociais e cuidado territorial no SUS, possuindo experiência na condução de ciclos de Educação em Saúde e na gestão em saúde pelo Ministério da Saúde, integrando recursos da arteterapia e questões psicossociais.</p>
+                <p><strong class="text-ink-900">O que me move na psicologia?</strong> Oferecer uma escuta acolhedora, ética e conectada à realidade concreta de cada pessoa. Acredito em um cuidado que não separa a dor emocional da história, dos vínculos e do contexto social em que vivemos, ajudando cada um a reconhecer suas próprias potências e a construir caminhos possíveis para uma vida mais leve e autêntica.</p>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-parchment-200 flex justify-center">
+                <a href="https://wa.me/5561995587439?text=Olá%20Raíssa!%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20sessões." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-olive-700 hover:bg-olive-800 text-parchment-50 px-7 py-3 rounded-xl font-medium transition">
+                    <span>Conversar com Raíssa no WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
