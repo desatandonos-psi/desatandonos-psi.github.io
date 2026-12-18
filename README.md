@@ -15,8 +15,9 @@ A página apresenta a proposta clínica e ética do coletivo em uma navegação 
 2. **A Terapia Narrativa (`#abordagem`)**: apresentação horizontal da abordagem para crianças, adolescentes, adultos e idosos, acompanhada do quadro reflexivo em papel quadriculado oliva e citação de referência.
 3. **O Desatando Nós (`#coletivo`)**: história de origem do coletivo na universidade e compromisso com uma psicologia democratizada, interseccional e contextualizada.
 4. **Nossos Profissionais (`#quem-somos`)**: perfis e modais com biografia completa de **Pedro Rian** (CRP 01/29682), **Yasmin Nunes** (CRP 01/29702) e **Raíssa Almeida** (CRP 01/29228).
-5. **Dúvidas Frequentes (`#faq`)**: acordeão interativo sobre público atendido, funcionamento da primeira sessão, honorários, recibos para reembolso e vagas sociais.
-6. **Vamos Conversar? (`#contato`)**: endereços presenciais em Brasília com mapas integrados e atalhos diretos para agendamento via WhatsApp.
+5. **Publicações (`publicacoes.html`)**: acervo de capítulos de livros, artigos e pesquisas produzidas por integrantes do coletivo com acesso direto aos textos completos.
+6. **Dúvidas Frequentes (`#faq`)**: acordeão interativo sobre público atendido, funcionamento da primeira sessão, honorários, recibos para reembolso e vagas sociais.
+7. **Vamos Conversar? (`#contato`)**: endereços presenciais em Brasília com mapas integrados e atalhos diretos para agendamento via WhatsApp.
 
 ---
 
@@ -25,6 +26,9 @@ A página apresenta a proposta clínica e ética do coletivo em uma navegação 
 ```text
 Site Desatando Nós/
 ├── index.html                           # Página principal com metadados de SEO e Open Graph
+├── publicacoes.html                     # Página de artigos, capítulos de livros e produções do coletivo
+├── sitemap.xml                          # Mapa do site para mecanismos de busca
+├── robots.txt                           # Diretrizes de indexação para buscadores
 ├── README.md                            # Documentação do projeto
 ├── .gitignore                           # Arquivos locais ignorados pelo controle de versão
 └── assets/
@@ -36,10 +40,12 @@ Site Desatando Nós/
     └── img/
         ├── logo.png                     # Logotipo recortado em alta definição com fundo transparente
         ├── hero-unb.jpg                 # Fotografia otimizada dos jardins e arquitetura da UnB
-        └── equipe/                      # Fotos otimizadas dos profissionais
-            ├── pedro-rian.jpg
-            ├── yasmin-nunes.jpg
-            └── raissa.jpg
+        ├── equipe/                      # Fotos otimizadas dos profissionais
+        │   ├── pedro-rian.jpg
+        │   ├── yasmin-nunes.jpg
+        │   └── raissa.jpg
+        └── publicacoes/                 # Capas otimizadas das publicações acadêmicas
+            └── interseccionalidades-e-subjetividades.jpg
 ```
 
 ---

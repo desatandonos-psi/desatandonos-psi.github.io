@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publicações | Desatando Nós</title>
+    <meta name="description"
+        content="Artigos, capítulos de livros e produções acadêmicas das psicólogas e psicólogos do coletivo Desatando Nós.">
+    <link rel="canonical" href="https://desatandonos-psi.github.io/publicacoes.html">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://desatandonos-psi.github.io/publicacoes.html">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Publicações | Desatando Nós">
+    <meta property="og:description"
+        content="Produções acadêmicas, capítulos de livros e pesquisas compartilhadas pelo coletivo Desatando Nós.">
+    <meta property="og:image" content="https://desatandonos-psi.github.io/assets/img/logo.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/img/logo.png">
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&family=Pompiere&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS & Estilos compartilhados (zero peso extra no cache) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body class="font-sans antialiased selection:bg-pistachio-300 selection:text-ink-900 min-h-screen flex flex-col">
+
+    <!-- Fio condutor superior da tríade 🧡💛💚 -->
+    <div class="fixed top-0 inset-x-0 z-50 h-1 flex" aria-hidden="true">
+        <div class="w-1/3 bg-clay-500"></div>
+        <div class="w-1/3 bg-amber-400"></div>
+        <div class="w-1/3 bg-olive-600"></div>
+    </div>
+
+    <!-- Navbar Dinâmica -->
+    <header>
+        <nav id="navbar"
+            class="fixed top-1 w-full z-40 transition-all duration-300 bg-parchment-100/90 backdrop-blur-md border-b border-clay-500/25">
+            <div class="max-w-6xl mx-auto px-6 py-3.5 flex justify-between items-center">
+                <a href="index.html"
+                    class="flex items-center gap-3 font-serif text-xl sm:text-2xl text-ink-900 font-bold tracking-tight">
+                    <img src="assets/img/logo.png" alt="Logo Desatando Nós" class="h-11 w-auto">
+                    <span>Desatando Nós</span>
+                </a>
+
+                <!-- Links Desktop -->
+                <div class="hidden md:flex items-center space-x-7 text-[0.95rem] font-medium text-ink-900">
+                    <a href="index.html#abordagem" class="hover:text-clay-600 transition">Como trabalhamos</a>
+                    <a href="index.html#coletivo" class="hover:text-clay-600 transition">O coletivo</a>
+                    <a href="index.html#quem-somos" class="hover:text-clay-600 transition">Quem somos</a>
+                    <a href="publicacoes.html" aria-current="page"
+                        class="text-clay-600 font-semibold underline decoration-clay-500 decoration-2 underline-offset-8">Publicações</a>
+                    <a href="index.html#faq" class="hover:text-clay-600 transition">Dúvidas</a>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <a href="index.html#contato"
+                        class="hidden sm:inline-flex items-center bg-olive-700 hover:bg-olive-800 text-parchment-50 px-5 py-2.5 rounded-full text-sm font-medium transition shadow-sm">
+                        Agendar consulta
+                    </a>
+
+                    <!-- Botão Menu Mobile -->
+                    <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu"
+                        aria-label="Abrir menu de navegação"
+                        class="md:hidden p-2 rounded-xl bg-parchment-50/90 border border-clay-500/30 text-ink-900">
+                        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Gaveta Mobile -->
+            <div id="mobile-menu"
+                class="hidden md:hidden bg-parchment-50/98 backdrop-blur-md border-b border-clay-500/25 px-6 pt-3 pb-6 shadow-md">
+                <div class="flex flex-col space-y-3 text-base font-medium text-ink-900">
+                    <a href="index.html#abordagem" class="py-2 border-b border-parchment-200 hover:text-clay-600">Como
+                        trabalhamos</a>
+                    <a href="index.html#coletivo" class="py-2 border-b border-parchment-200 hover:text-clay-600">O
+                        coletivo</a>
+                    <a href="index.html#quem-somos" class="py-2 border-b border-parchment-200 hover:text-clay-600">Quem
+                        somos</a>
+                    <a href="publicacoes.html" aria-current="page"
+                        class="py-2 border-b border-parchment-200 text-clay-600 font-semibold">Publicações</a>
+                    <a href="index.html#faq" class="py-2 border-b border-parchment-200 hover:text-clay-600">Dúvidas
+                        frequentes</a>
+                    <a href="index.html#contato"
+                        class="mt-2 inline-flex items-center justify-center bg-olive-700 hover:bg-olive-800 text-parchment-50 px-5 py-3 rounded-full text-sm font-medium transition">
+                        Agendar consulta
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-1">
+        <!-- Cabeçalho Editorial da Página de Publicações -->
+        <section
+            class="relative pt-32 pb-16 px-6 bg-parchment-300/75 border-b border-parchment-300 overflow-hidden">
+            <!-- Grafismo sutil da tríade no canto superior esquerdo -->
+            <svg class="hidden md:block absolute top-14 left-6 w-32 h-32 pointer-events-none opacity-75"
+                viewBox="0 0 140 140" fill="none" aria-hidden="true">
+                <line x1="-10" y1="20" x2="75" y2="125" stroke="#79B443" stroke-width="2.5" />
+                <line x1="-10" y1="42" x2="58" y2="126" stroke="#F4C44E" stroke-width="2.5" />
+                <line x1="-10" y1="64" x2="41" y2="127" stroke="#C86D44" stroke-width="2.5" />
+            </svg>
+
+            <!-- Anéis concêntricos orgânicos à direita -->
+            <svg class="hidden md:block absolute -bottom-12 -right-10 w-52 h-52 pointer-events-none opacity-70"
+                viewBox="0 0 200 200" fill="none" aria-hidden="true">
+                <circle cx="135" cy="135" r="68" stroke="#79B443" stroke-width="2.5" />
+                <circle cx="128" cy="140" r="62" stroke="#F4C44E" stroke-width="2.5" />
+                <circle cx="138" cy="129" r="57" stroke="#C86D44" stroke-width="2.5" />
+            </svg>
+
+            <div class="max-w-4xl mx-auto text-center relative z-10">
+                <p class="font-hand text-2xl sm:text-[1.75rem] text-olive-800 mb-3">
+                    Saberes tecidos entre a clínica, a pesquisa e o território
+                </p>
+                <h1 class="tag-desatando font-serif text-3xl sm:text-4xl font-bold mb-6">
+                    Nossas publicações
+                </h1>
+                <p class="text-ink-700 text-base sm:text-lg max-w-2xl mx-auto leading-[1.75]">
+                    Reunimos aqui artigos, capítulos de livros e estudos produzidos por integrantes do coletivo. Clique
+                    em qualquer publicação para abrir e ler o material gratuito na íntegra.
+                </p>
+            </div>
+        </section>
+
+        <!-- Grade de Quadrinhos de Publicações -->
+        <section class="py-20 px-6">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                    <!-- Quadrinho 1: Capítulo 7 (Pedro Rian) -->
+                    <a href="https://culturaacademica.com.br/wp-content/uploads/woocommerce_uploads/2026/12/Interseccionalidades-e-subjetividades-PROVA-FINAL-jriux8.pdf#page=158"
+                        target="_blank" rel="noopener noreferrer"
+                        class="card-editorial rounded-2xl overflow-hidden flex flex-col justify-between group focus:outline-none">
+
+                        <div>
+                            <!-- Moldura da Capa -->
+                            <div
+                                class="relative bg-parchment-200/70 p-6 flex items-center justify-center border-b border-parchment-200">
+                                <span
+                                    class="absolute top-3.5 left-3.5 z-10 bg-parchment-50/95 border border-clay-500/40 text-ink-900 text-xs font-semibold px-3 py-1 rounded-full shadow-sm">
+                                    Capítulo de livro · Cap. 7
+                                </span>
+                                <img src="assets/img/publicacoes/interseccionalidades-e-subjetividades.jpg"
+                                    alt="Capa do livro Interseccionalidades e subjetividades: encruzilhadas, corpos e territórios"
+                                    loading="lazy"
+                                    class="h-64 w-auto object-contain rounded-md shadow-md transition-transform duration-300 group-hover:scale-[1.03]">
+                            </div>
+
+                            <!-- Informações do Trabalho -->
+                            <div class="p-6 pb-4">
+                                <p class="text-xs font-semibold text-clay-600 mb-2">
+                                    Cultura Acadêmica (Editora Unesp) · 2026
+                                </p>
+                                <h2
+                                    class="font-serif text-xl font-bold text-ink-900 leading-snug mb-3 group-hover:text-clay-600 transition-colors">
+                                    Interseccionalidade: lacunas e potencialidades na trajetória de formação em
+                                    psicologia
+                                </h2>
+                                <p class="text-sm text-ink-700 leading-relaxed mb-4">
+                                    <strong>Pedro Rian P. dos Santos</strong>, Iago F. Sampaio, Hadassa E. D. Sales e
+                                    Cláudia de O. Alves.
+                                </p>
+                                <p class="text-xs text-ink-500 leading-relaxed bg-parchment-100/90 rounded-xl p-3 border border-parchment-200">
+                                    Publicado no livro <em>Interseccionalidades e subjetividades: encruzilhadas, corpos
+                                        e territórios</em> (Coleção Ayo Tekohá, p. 157 a 186).
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Rodapé Clicável do Quadrinho -->
+                        <div class="px-6 pb-6 pt-2">
+                            <span
+                                class="w-full py-2.5 px-4 rounded-xl bg-olive-700 group-hover:bg-olive-800 text-parchment-50 font-medium text-sm transition inline-flex items-center justify-center gap-2 shadow-sm">
+                                <span>Acessar capítulo em PDF</span>
+                                <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" fill="none"
+                                    stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14">
+                                    </path>
+                                </svg>
+                            </span>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-olive-900 text-parchment-100 border-t-[3px] border-clay-500">
+        <div class="max-w-6xl mx-auto px-6 py-12 flex flex-col md:flex-row justify-between items-center gap-6 text-sm">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-parchment-50 flex items-center justify-center p-1.5">
+                    <img src="assets/img/logo.png" alt="Logo Desatando Nós" class="w-full h-full object-contain">
+                </div>
+                <div>
+                    <p class="font-serif font-semibold text-base text-parchment-50">Desatando Nós</p>
+                    <p class="text-xs text-parchment-200/80">Psicologia, Terapia Narrativa e Práticas Colaborativas ·
+                        Brasília/DF e Online</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center gap-5">
+                <a href="https://instagram.com/desatandonos.psi" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 bg-olive-800 hover:bg-olive-700 text-parchment-50 px-4 py-2 rounded-full transition">
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                    </svg>
+                    <span>@desatandonos.psi</span>
+                </a>
+                <p class="text-parchment-200/75 text-xs">&copy; 2026 Desatando Nós. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
